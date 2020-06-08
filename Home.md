@@ -4,13 +4,13 @@ This wiki houses the timelines for the various user-friendly networks subproject
 
 ## Summer 2020: Weekly priorities lists
 ### Week 1 (June 15-19)
-Primary goal: Do a deep dive into the ITS dataset. 
+**Primary goal:** Do a deep dive into the ITS dataset. 
   - Write up the metadata for the dataset. 
   - Determine which fields are most relevant to us.
   - Sketch out rough notes on what we might do with the data we deem most relevant.
   - Write a Python script to extract some element of the data from the dataset. (Timestamps of posts and replies; IDs of helpseekers; etc.)
 
-Secondary goal: Identify alternate datasets
+**Secondary goal:** Identify alternate datasets
   - Identify (via Google search, other methods?) 3 popular forums where people seek out tech support for their homes. 
     - Craft searches that home network maintainers are likely to make
     - Record results of these searches (i.e. take notes on the sites that come up)
